@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-font {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* shared styles */
+.display-flex {
+    display: flex;
+}
+
+/* dark02 */
+.text-gray {
+    color: #424242;
+}
+
+/* dark03 */
+.text-light-gray {
+    color: #727272;
+}
+
+.bg-light {
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+.btn-primary {
+    background-color: #FF900E;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: white;
+    padding: 20px 25px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 20px;
+}
+
+main {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+main>section {
+    margin-top: 130px;
+}
+
+/* header styles */
+
+
+/* navbar releated  styles */
+.nav-bar {
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.brand {
+    font-weight: 700;
+    font-size: 2.8rem;
+}
+
+.nav-item {
+    justify-content: space-between;
+}
+
+.nav-item {
+    list-style: none;
+    margin-right: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-bar,
+.banner {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+.banner-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.banner-title {
+    font-weight: 700;
+    font-size: 4rem;
+}
+
+.banner-description {
+    font-size: 1rem;
+    /* line-height: 26px;
+    margin-bottom: 40px; */
+}
+
+.banner-image {
+    width: 100%;
+}
+
+
+.teams {
+    align-items: center;
+}
+
+.image-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.our-features {
+    margin-left: 50px;
+    max-width: 530px;
+}
+
+.feature-title {
+    font-size: 2.9rem;
+    font-weight: 700;
+}
+
+#quick-list {
+    font-weight: 500;
+}
+
+#last-part {
+    color: #FF900E;
+}
+
+.feature-ditels {
+    font-size: 1rem;
+    line-height: 26px;
+}
+
+
+.feature {
+    gap: 140px;
+}
+
+.feature_title {
+    font-size: 2.8rem;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+#feature-title-border {
+    border-left: 5px solid #FF900E;
+}
+
+.featre_description {
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+
+.feature-card-description {
+    line-height: 26px;
+    margin-top: 10px;
+}
+
+/* overlap button  */
+
+#experience-badge {
+    padding: 45px 42px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-left: -100px;
+    margin-top: -115px;
+}
+
+#experience-years {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+/* .featured-architect img {
+    width: 100%;
+} */
+
+.feature-card {
+    padding: 30px;
+    box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.25);
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.feature-card-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+
+.fact-title {
+    font-size: 2.8rem;
+}
+
+
+.fact-description {
+    max-width: 540px;
+    margin-top: 10px;
+}
+
+
+.facts-container {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+
+.fact {
+    border: 1px solid #FF900E;
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.fact-number {
+    font-size: 2.8rem;
+    font-weight: 600;
+}
+
+.fact-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #727272;
+}
+
+.sponsor-info {
+    max-width: 540px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.sponsor-title {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.sponsor-ditels {
+    line-height: 26px;
+}
+
+.sponsor-fotage {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.sponsor-fotage img {
+    filter: grayscale(100%);
+}
+
+
+footer {
+    max-width: 1440px;
+    margin: 150px auto;
+    text-align: center;
+
+}
+
+.footer-text {
+    font-size: 1.25rem;
+    font-weight: 400;
+    padding: 35px 0;
+}
+
+/* responsive media query */
+@media screen and (max-width:576px) {
+
+    .nav-bar,
+    .nav-links,
+    .teams,
+    .feature {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .image-container,
+    .facts-container,
+    .sponsor-fotage {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+
+    .facts-container,
+    .sponsor-fotage {
+        justify-items: center;
+    }
+
+    #experience-badge {
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+
+    .featured-architect img {
+        width: 100%;
+    }
+
+}
